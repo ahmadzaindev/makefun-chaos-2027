@@ -29,6 +29,10 @@ CANDIDATES = [
     "expiry date, and cash gets a curfew.",
     "In 2027 the bakery sells yesterday's bread at today's price "
     "and calls the difference a forecast.",
+    "By 2027, the bus fare changes twice per route, and the "
+    "driver announces each new price like a weather update.",
+    "In 2027, landlords ask for rent in advance, employers pay in "
+    "arrears, and the calendar is the only thing anyone trusts.",
 ]
 
 # A scene that could be photographed: bakery, shelf, queue, ATM, rent.
@@ -40,7 +44,8 @@ ECON = ("price", "wage", "credit", "bank", "rent", "costs", "pay",
 # Quotable, repeatable endings.
 PUNCH = ("train departures.", "morning's price.'", "bank opens.",
          "instead of receipts.", "open at nine.", "a receipt.",
-         "a curfew.", "a forecast.")
+         "a curfew.", "a forecast.", "a weather update.",
+         "anyone trusts.")
 
 
 def score(text):
